@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "568838003847",
+    "project_id": "hppandemiccare",
+    "storage_bucket": "hppandemiccare.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:568838003847:android:a204cb712fdce7c5376c22",
+        "android_client_info": {
+          "package_name": "com.example.hp_pandemic_care"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0eQttYXSuHkqU7cjN98XPkVnTWWRr9ik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
